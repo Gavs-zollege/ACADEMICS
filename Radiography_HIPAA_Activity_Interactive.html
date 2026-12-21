@@ -165,16 +165,16 @@
 const scenarios = [
   {
     section: "Patient Protection",
-    scenario: "A patient asks, \u201cWhy do I need the lead apron and thyroid collar every single time? I just had X-rays taken six months ago at another office.\u201d",
+    scenario: "A patient asks, \u201cWhy didn't you put a lead apron and thyroid collar on me? My last office always used them.\u201d",
     prompt: "What's the best response?",
     options: [
-      "Skip the apron this time since it was recently done elsewhere — one less exposure won't matter.",
-      "Explain that shielding is used on every exposure for every patient, regardless of history, as a standard ALARA practice.",
-      "Tell them it's optional and let them decide.",
-      "Use only the thyroid collar this time to save time.",
+      "Apologize and say the apron was forgotten.",
+      "Explain that the ADA (2024) no longer recommends routine aprons and collars, because digital receptors, rectangular collimation, and correct technique keep the dose low.",
+      "Tell them dental x-rays give off no radiation, so nothing is needed.",
+      "Tell them aprons are now only for children and pregnant patients.",
     ],
     answer: 1,
-    explain: "ALARA-based shielding (lead apron + thyroid collar) is applied on every intraoral and panoramic exposure, without exception — it's not based on how recently the patient had prior imaging elsewhere.",
+    explain: "Lead aprons and thyroid collars are no longer recommended for routine use (ADA 2024), including for children and pregnant patients. They do not stop internal scatter and can block the beam. Follow state law if it still requires shielding.",
   },
   {
     section: "Operator Protection",
